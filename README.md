@@ -196,4 +196,4 @@ JWT tokens are used for authentication. Tokens are stored in localStorage and in
 
 ## License
 
-MIT License
+Project-authored code is available under the [MIT License](LICENSE). Third-party dependencies and demo photos are not relicensed; see [Third-party notices](THIRD_PARTY_NOTICES.md).
